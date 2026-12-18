@@ -1,11 +1,12 @@
 
-[![Linkedin Badge](https://img.shields.io/badge/-Linkedin-0A66C2?style=flat-square)](https://www.linkedin.com/in/ji-yoon-choi-252920201/)
 [![Gmail Badge](https://img.shields.io/badge/-Gmail-EA4335?style=flat-square)](mailto:chichoon.choi@gmail.com)
 [![Tistory Badge](https://img.shields.io/badge/-Tistory-000000?style=flat-square)](https://blog.chichoon.com)
 
 ![School](https://img.shields.io/badge/Konkuk%20Univ.-2017.03~2021.02-777777?style=for-the-badge&labelColor=0E5F3D)
 
 <!--
+
+[![Linkedin Badge](https://img.shields.io/badge/-Linkedin-0A66C2?style=flat-square)](https://www.linkedin.com/in/ji-yoon-choi-252920201/)
 
 ![Solved.ac 프로필](http://mazassumnida.wtf/api/v2/generate_badge?boj=chichoon)
 
